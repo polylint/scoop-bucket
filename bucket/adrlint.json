@@ -1,16 +1,16 @@
 {
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "A fast, opinionated linter and formatter for MADR architecture decision records",
   "homepage": "https://github.com/polylint/adrlint",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/polylint/adrlint/releases/download/v0.5.2/adrlint-x86_64-pc-windows-msvc.zip",
-      "hash": "eb602dc0f13b3d1f50009bbad3cf7b4dde54c26ab0e08c90bf2408f08714792b"
+      "url": "https://github.com/polylint/adrlint/releases/download/v0.5.3/adrlint-x86_64-pc-windows-msvc.zip",
+      "hash": "b8744dc647ae723e4e5abad68f367648f2fd4a5b1ffda30d29c5a7b01c818e06"
     },
     "arm64": {
-      "url": "https://github.com/polylint/adrlint/releases/download/v0.5.2/adrlint-aarch64-pc-windows-msvc.zip",
-      "hash": "6aa110c3cf155ae3b192834500f1ab6d0cd063d20f48f1d9125f760de8f85de5"
+      "url": "https://github.com/polylint/adrlint/releases/download/v0.5.3/adrlint-aarch64-pc-windows-msvc.zip",
+      "hash": "916e14327ca9d92972645af8a9682a305f7212267c70d5cd80ff150350aa87f4"
     }
   },
   "bin": "adrlint.exe",
