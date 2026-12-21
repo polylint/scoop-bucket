@@ -1,16 +1,16 @@
 {
-  "version": "0.9.4",
+  "version": "0.9.5",
   "description": "Fast dependency linter for JavaScript and TypeScript monorepos.",
   "homepage": "https://github.com/polylint/skif",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/polylint/skif/releases/download/v0.9.4/skif-x86_64-pc-windows-msvc.zip",
-      "hash": "e6f1ce89a2dcdf1024e073e7550c594441b90231a3b98213678210e835cc9157"
+      "url": "https://github.com/polylint/skif/releases/download/v0.9.5/skif-x86_64-pc-windows-msvc.zip",
+      "hash": "6faba9633fdecb4de9f51540f516eba4d27bf10da79b75263ecf90367bed2021"
     },
     "arm64": {
-      "url": "https://github.com/polylint/skif/releases/download/v0.9.4/skif-aarch64-pc-windows-msvc.zip",
-      "hash": "9b242c1c33e3fc4e782d9f7e205161e13732373e07a2d6d2e46d90c56b60af0a"
+      "url": "https://github.com/polylint/skif/releases/download/v0.9.5/skif-aarch64-pc-windows-msvc.zip",
+      "hash": "5395831d5186bade18dfda08f67571c6e098157aeea9fecf98f0f25f181609c5"
     }
   },
   "bin": "skif.exe",
